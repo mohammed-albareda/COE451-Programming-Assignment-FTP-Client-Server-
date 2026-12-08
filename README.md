@@ -1,5 +1,4 @@
-# COE451 Programming Assignment: FTP Client–Server  
-# واجب برمجة COE451: عميل–خادم FTP
+# COE451 Programming Assignment: FTP Client–Server 
 
 
 ## Description
@@ -197,7 +196,7 @@ This can be achieved by pre-appending a 4-byte length field, this way the receiv
 Advanced AI Solutions Specialist | Cybersecurity Expert  
 أخصائي حلول الذكاء الاصطناعي المتقدمة | متخصص في أمن سيبراني | Systems Architect 
 
-[GitHub](https://github.com/mohammed-albareda) | [LinkedIn](https://www.linkedin.com/in/Mohammed-Albareda) | [Instagram](https://www.instagram.com/mhmd.lbrdh?igsh=a2J4aXVidHpsb3Yw) | [Facebook](https://www.facebook.com/share/18Gh1EKFnP/)  
+[GitHub](https://github.com/mohammed-albareda) | [LinkedIn](https://www.linkedin.com/in/Mohammed-Albareda) 
 
 📧 mohmmedas2004@gmail.com | 📱 +967775503801
 
